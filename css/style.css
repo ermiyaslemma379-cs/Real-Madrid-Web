@@ -152,3 +152,48 @@ mark {
     padding: 2px 5px;
     border-radius: 3px;
 }
+footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #eeeeee;
+    color: #777777;
+}
+hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+}
+@media (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+    header h1 {
+        font-size: 27px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    main {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+    section {
+        padding: 20px;
+    }
+    section h2 {
+        font-size: 21px;
+    }
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+    table {
+        font-size: 13px;
+    }
+    th, td {
+        padding: 9px;
+    }
+}
