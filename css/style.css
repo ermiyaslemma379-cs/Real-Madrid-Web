@@ -15,3 +15,30 @@ header {
     padding: 45px 20px;
     border-bottom: 1px solid #eeeeee;
 }
+header h1 {
+    color: #003b7a;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+nav {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
