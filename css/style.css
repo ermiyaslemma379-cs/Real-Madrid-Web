@@ -94,3 +94,61 @@ main a {
 main a:hover {
     text-decoration: underline;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: left;
+}
+th, td {
+    padding: 14px;
+    border: 1px solid #eeeeee;
+}
+th {
+    background-color: #003b7a;
+    color: #ffffff;
+}
+tr:nth-child(even){
+    background-color: #f5f8fc;
+}
+form p{
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #444444;
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+input:focus, textarea:focus {
+    border-color: #00529f;
+}
+
+textarea {
+    resize: vertical;
+}
+button {
+    background-color: #003b7a;
+    color: #ffffff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+mark {
+    background-color: #e6f0ff;
+    color: #003b7a;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
